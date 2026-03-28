@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Universe Premium ❤️</title><style>
+body{
+margin:0;
+font-family:Segoe UI;
+background:linear-gradient(135deg,#020617,#0f172a,#000);
+color:#fff;
+overflow-x:hidden;
+}
+
+/* LOADER */
+#loader{
+position:fixed;inset:0;
+background:#000;
+display:flex;flex-direction:column;
+justify-content:center;align-items:center;
+z-index:99999;
+}
+.loader-heart{
+font-size:40px;
+animation:beat 1s infinite;
+}
+@keyframes beat{
+0%,100%{transform:scale(1)}50%{transform:scale(1.3)}
+}
+
+#lock{
+position:fixed;inset:0;display:flex;flex-direction:column;
+justify-content:center;align-items:center;background:#000;z-index:9999;
+}
+input{padding:10px;border-radius:6px;border:none;}
+button{
+margin-top:10px;padding:10px 18px;border:none;border-radius:6px;
+background:linear-gradient(45deg,#ff4d6d,#ff758f);color:#fff;cursor:pointer;
+}
+
+.nav{
+position:fixed;top:0;width:100%;display:flex;justify-content:center;gap:10px;
+padding:10px;background:rgba(0,0,0,0.6);backdrop-filter:blur(12px);z-index:1000;
+}
+.nav button{
+background:linear-gradient(45deg,#ff4d6d,#ff758f);
+border:none;padding:8px 12px;border-radius:6px;cursor:pointer;
+}
+
+.section{display:none;padding:90px 20px;animation:fade .6s ease;}
+.active{display:block;}
+@keyframes fade{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;position:relative;text-align:center;}
+.hero video{position:absolute;width:100%;height:100%;object-fit:cover;filter:brightness(0.6);}
+.hero h1{z-index:2;background:rgba(0,0,0,0.5);padding:20px;border-radius:12px;backdrop-filter:blur(10px);}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:20px;margin:10px;border-radius:12px;
+backdrop-filter:blur(10px);
+transition:.3s;cursor:pointer;
+}
+.card:hover{transform:scale(1.07);box-shadow:0 0 25px #ff4d6d;}
+
+.modal{
+display:none;position:fixed;inset:0;
+background:rgba(0,0,0,0.85);
+justify-content:center;align-items:center;z-index:2000;
+}
+.modal-content{
+background:#111;padding:20px;border-radius:12px;
+max-width:500px;text-align:center;box-shadow:0 0 30px #ff4d6d;
+white-space:pre-line;
+animation:pop .3s ease;
+}
+@keyframes pop{
+from{transform:scale(0.7);opacity:0}to{transform:scale(1);opacity:1}
+}
+
+.heart{position:fixed;color:#ff4d6d;animation:float 6s linear infinite;}
+@keyframes float{0%{transform:translateY(100vh);}100%{transform:translateY(-10vh);opacity:0;}}
+
+</style></head><body><!-- LOADER --><div id="loader">
+<div class="loader-heart">❤️</div>
+<p>Loading Love Universe...</p>
+</div><div id="lock">
+<h2>Enter Password ❤️</h2>
+<input type="password" id="pass">
+<button onclick="check()">Unlock</button>
+</div><div class="nav">
+<button onclick="show('home')">Home</button>
+<button onclick="show('shayari')">Shayari</button>
+<button onclick="show('letters')">Letters</button>
+<button onclick="show('games')">Games</button>
+<button onclick="show('extras')">Extras</button>
+</div><div id="home" class="section active">
+<div class="hero">
+<video autoplay muted loop>
+<source src="https://cdn.coverr.co/videos/coverr-love-relationship-9468/1080p.mp4">
+</video>
+<h1>For Khushboo ❤️<br>My Khushi • My Bachu • My Life Line 💖</h1>
+</div>
+</div><div id="shayari" class="section">
+<div class="card" onclick="openModal('Aap meri Khushi ho 💖\nAap meri life ka sabse pyaara hissa ho.')">Shayari 1</div>
+<div class="card" onclick="openModal('Aap meri Life Line ho 💞\nAapke bina sab adhoora lagta hai.')">Shayari 2</div>
+<div class="card" onclick="openModal('Aap meri Bachu 🥰\nAapki smile meri duniya roshan karti hai.')">Shayari 3</div>
+<div class="card" onclick="openModal('Aap meri Khusboo 🌸\nAap meri har subah ka reason ho.')">Shayari 4</div>
+<div class="card" onclick="openModal('Aap meri priority ho ❤️\nAapka respect aur care mere liye sab kuch hai.')">Shayari 5</div>
+<div class="card" onclick="openModal('Aap meri everything ho 💖\nMain aapko hamesha special feel karana chahta hoon.')">Shayari 6</div>
+</div><div id="letters" class="section">
+<div class="card" onclick="openModal('Dear Khushboo ❤️\nAap meri respect ho aur meri life ka sabse important part ho.')">Letter 1</div>
+<div class="card" onclick="openModal('Dear My Khushi 💖\nAap meri priority ho, always.')">Letter 2</div>
+<div class="card" onclick="openModal('Dear My Bachu 🥰\nAapki care mere liye bahut important hai.')">Letter 3</div>
+<div class="card" onclick="openModal('Dear My Life Line 💞\nMain hamesha aapke saath hoon.')">Letter 4</div>
+<div class="card" onclick="openModal('Dear My Khushboo 🌸\nAap mere liye sab kuch ho.')">Letter 5</div>
+<div class="card" onclick="openModal('Dear My Everything ❤️\nI truly care and respect you always.')">Letter 6</div>
+</div><div id="games" class="section">
+<div class="card" onclick="openModal('Love Meter ❤️\nResult: Infinite Love 💖')">Love Meter</div>
+<div class="card" onclick="openModal('Choice Game 🎯\nCorrect choice: You 💞')">Choice Game</div>
+<div class="card" onclick="openModal('Mind Game 🧠\nAnswer: Khushboo 💖')">Mind Game</div>
+<div class="card" onclick="openModal('Hidden Game 🔐\nSecret: I Love You 💕')">Hidden Game</div>
+<div class="card" onclick="openModal('Luck Game 🎲\nResult: Always Together 💞')">Luck Game</div>
+</div><div id="extras" class="section">
+<div class="card">My Khushi 💖</div>
+<div class="card">My Bachu 🥰</div>
+<div class="card">My Life Line 💞</div>
+<div class="card">My Everything ❤️</div>
+</div><div id="modal" class="modal" onclick="closeModal()">
+<div class="modal-content" id="modalText"></div>
+</div><iframe width="0" height="0" src="https://www.youtube.com/embed/2Vv-BfVoq4g?autoplay=1&loop=1&playlist=2Vv-BfVoq4g" allow="autoplay"></iframe><script>
+window.onload=function(){
+setTimeout(()=>{
+document.getElementById('loader').style.display='none';
+},1500);
+}
+
+function check(){
+if(document.getElementById('pass').value==='29062010'){
+document.getElementById('lock').style.display='none';
+}else{alert('Wrong Password');}
+}
+
+function show(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+
+function openModal(text){
+let audio=new Audio('https://actions.google.com/sounds/v1/cartoon/pop.ogg');
+audio.play();
+document.getElementById('modal').style.display='flex';
+document.getElementById('modalText').innerText=text;
+}
+
+function closeModal(){document.getElementById('modal').style.display='none';}
+
+setInterval(()=>{
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),6000);
+},120);
+</script></body>
+</html>
